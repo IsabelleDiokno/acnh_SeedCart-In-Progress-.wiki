@@ -1,6 +1,6 @@
 Welcome to the acnh_SeedCart wiki!
 
-This is an android Point of Sale (POS) application integrated with 3rd party solution using AIDL communication to process transactions in semi-integrated environment using the theme of Nintendo's Animal Crossing. 
+This is my second android Point of Sale (POS) application integrated with 3rd party solution using AIDL communication to process transactions in semi-integrated environment using the theme of Nintendo's Animal Crossing. 
 
 As of 1/24/2024 the following features are supported: 
 * Idle menu screen displays the following information upon application startup:\
