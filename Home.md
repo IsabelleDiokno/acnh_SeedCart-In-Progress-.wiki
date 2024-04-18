@@ -103,7 +103,7 @@ o	EMV Information (Failed Transaction): AC, AIP, AVN, IAUTHD
 •	TID
 •	Transaction Counts
 •	Result Code/Result Text
-* * Transaction Lookup:
+* * Lookup:
 •	Look up Transaction by RefNum
 •	Display:
 o	Transaction Date/Time
