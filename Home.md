@@ -1,4 +1,5 @@
 Welcome to the acnh_SeedCart wiki!
+***This project and documentation is still a work in progress. Thanks for stopping by!***
 1. Purpose:
 This is my second android Point of Sale (POS) application integrated with 3rd party solution using AIDL communication to process transactions in semi-integrated environment using the theme of Nintendo's Animal Crossing. This project was used to solidify and demonstrate my understanding of using POSLink SDK with BroadPOS Application to complete payments on a Pax Android Payment terminal.
 
