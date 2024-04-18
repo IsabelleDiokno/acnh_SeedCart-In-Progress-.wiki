@@ -55,11 +55,11 @@ o	Entry Mode
 o	Cardholder Name
 
 
- * Images of App: 
--Menu: <img width="212" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/9b25b66e-5e23-4f14-9fe0-964e9e5425fb">
--Sale: <img width="215" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/465eb9e4-f013-4d6e-973e-8364ba1d1b48">
--Void:<img width="215" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/88f78a59-568c-4fce-a840-a421e28a8915">
--Transaction Lookup:<img width="216" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/09a34043-0d35-4ccd-be21-c7d0a055586f">
+
+* Menu: <img width="212" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/9b25b66e-5e23-4f14-9fe0-964e9e5425fb">
+* Sale: <img width="215" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/465eb9e4-f013-4d6e-973e-8364ba1d1b48">
+* Void:<img width="215" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/88f78a59-568c-4fce-a840-a421e28a8915">
+* Transaction Lookup:<img width="216" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/09a34043-0d35-4ccd-be21-c7d0a055586f">
 
 -4/18/2024 the following features are supported: Added "Cancel" button function to Sale, Void, Refund, Lookup. Updated and improved UI. 
 -1/24/2024 the following features are supported: 
