@@ -58,8 +58,8 @@ o	Cardholder Name
  * Images of App: 
 Menu: 
 <img width="212" alt="image" src="https://github.com/IsabelleDiokno/acnh_SeedCart-In-Progress-/assets/35979476/9b25b66e-5e23-4f14-9fe0-964e9e5425fb">
-
-As of 1/24/2024 the following features are supported: 
+-4/18/2024 the following features are supported: Added "Cancel" button function to Sale, Void, Refund, Lookup. Updated and improved UI. 
+-1/24/2024 the following features are supported: 
 * Idle menu screen displays the following information upon application startup:\
 •	SN
 •	Model Name
